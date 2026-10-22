@@ -1,0 +1,6 @@
+build/
+cmake-build-*/
+.idea/
+out.txt
+.DS_Store
+README.md
